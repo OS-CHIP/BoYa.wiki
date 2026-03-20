@@ -1,6 +1,7 @@
 Welcome to the BoYa wiki!
 
-# ![输入图片说明](https://foruda.gitee.com/images/1767160999928379842/2635fa24_16521532.png "icon - 副本.png")
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/0f949706-790c-49d9-bc7d-fe821645f61a" />
+
 # BoYa 波形调试工具
 
 ## 项目简介
@@ -24,7 +25,8 @@ BoYa 是一个功能丰富、高级开源的波形查看器和调试分析工具
 - Windows（预编译二进制）
 - Linux（预编译二进制）
 
-# ![输入图片说明](https://foruda.gitee.com/images/1767154829217553096/6de1ac46_16521532.png "lQLPJwrjcxVsLzfNCCPNDvmwPssj7dAZsXwJLkZTylOHAA_3833_2083.png")
+<img width="3833" height="2083" alt="image" src="https://github.com/user-attachments/assets/70b78738-cd15-4fe4-9443-85d10b05921c" />
+
 
 ---
 
