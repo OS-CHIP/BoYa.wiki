@@ -1,6 +1,7 @@
 ## 波形加载
 支持vcd、fst格式的波形文件
 可通过菜单`File` `Open File`或文件夹图标或Ctrl+O快捷键打开资源管理器，选择需要加载的vcd或fst文件
+
 <img width="650" height="251" alt="image" src="https://github.com/user-attachments/assets/661efca3-a327-48ad-8fc8-e296789e923e" />
 ## rtl加载
 支持多v sv filelist加载
