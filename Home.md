@@ -25,7 +25,7 @@ BoYa 是一个功能丰富、高级开源的波形查看器和调试分析工具
 - Windows（预编译二进制）
 - Linux（预编译二进制）
 
-<img width="3833" height="2083" alt="image" src="https://github.com/user-attachments/assets/70b78738-cd15-4fe4-9443-85d10b05921c" />
+<img  alt="image" src="https://github.com/user-attachments/assets/70b78738-cd15-4fe4-9443-85d10b05921c" />
 
 
 ---
