@@ -7,6 +7,7 @@
 ## rtl加载
 支持多v sv filelist加载
 可通过菜单`File` `Import Design`或Ctrl+I打开页面选择需要加载的rtl文件,可选择多文件夹下的多个文件
+
 <img alt="image" src="https://github.com/user-attachments/assets/56ec9ebb-c2f7-48d0-b558-9208f2abcfd4" />
 ## 命令行方式加载
 -f, --filelist <path>         Filelist input file path (can be specified multiple times)
