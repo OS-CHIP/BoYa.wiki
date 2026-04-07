@@ -1,123 +1,122 @@
-Welcome to the BoYa wiki!
+# Welcome to the BoYa wiki!
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/0f949706-790c-49d9-bc7d-fe821645f61a" />
 
-# BoYa 波形调试工具
+# BoYa Waveform Debugging Tool
 
-## 项目简介
+## Project Introduction 
+BoYa is a feature-rich, advanced open-source waveform viewer and debugging analysis tool designed specifically for **digital logic designers**​ and **verification engineers**.
 
-BoYa 是一个功能丰富、高级开源的波形查看器和调试分析工具，专门为**数字逻辑设计者**和**验证工程师**设计。
+## Core Features
 
-## 核心特性
+### Multi-format Support
+- Supports **VCD**​ and **FST​** waveform formats
+- Supports waveform and **SystemVerilog, Verilog, Chisel**​ source code project association
+- Supports cross-code mapping (SystemVerilog ↔ Chisel/Scala)
 
-### 多格式支持
-- 支持 **VCD** 和 **FST** 波形格式
-- 支持波形与 **SystemVerilog、Verilog、Chisel** 源代码项目关联
-- 支持跨代码映射（SystemVerilog ↔ Chisel/Scala）
+### Interactive Analysis
+- Double-click signals to quickly navigate to corresponding RTL source code
+- Signal driver and load tracing
+- Global signal search (supports expression search)
+- Edge detection and statistics (rising/falling edge counting)
 
-### 交互式分析
-- 双击信号快速导航到对应 RTL 源码
-- 信号驱动源（Driver）和负载（Load）追踪
-- 全局信号搜索（支持表达式搜索）
-- 边沿检测与统计（上升/下降沿计数）
-
-### 跨平台
-- Windows（预编译二进制）
-- Linux（预编译二进制）
+### Cross-platform
+- Windows (pre-compiled binaries)
+- Linux (pre-compiled binaries)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/70b78738-cd15-4fe4-9443-85d10b05921c" />
 
 
 ---
 
-## 功能模块
+## Functional Modules
 
-### 1. 文件加载
-- 加载多个波形文件（VCD、FST）
-- 加载多个 RTL 源文件（.v、.sv）
-- 保存/加载工作区历史（含信号列表、分组等）
+### 1. File Loading
+- Load multiple waveform files (VCD, FST)
+- Load multiple RTL source files (.v, .sv)
+- Save/Load workspace history (including signal lists, groupings, etc.)
 
-### 2. 信号管理
-| 功能 | 说明 |
+### 2. Signal Management
+| Feature | Description |
 |------|------|
-| 信号添加 | 批量或逐个从源码面板添加 |
-| 信号分组 | 创建、重命名、移动、删除分组 |
-| 信号高亮 | 背景高亮、路径复制、置顶 |
-| 值显示切换 | Binary/Octal/Decimal/Hexadecimal |
-| 表达式支持 | 逻辑运算、位拼接等 |
+| Signal Addition | Signal Addition |
+| Signal Grouping | Create, rename, move, delete groups |
+| Signal Highlighting | Background highlighting, copy path, pin to top |
+| Value Display Toggle | Binary/Octal/Decimal/Hexadecimal |
+| Expression Support | Logical operations, bit concatenation, etc. |
 
-### 3. 波形分析
-- 波形缩放与多区域显示
-- 时间戳跳转
-- 边沿/跳变检测（基于值变化或信号变化）
-- 选定时间范围内上升/下降沿统计
+### 3. Waveform Analysis
+- Waveform zooming and multi-region display
+- Timestamp jumping
+- Edge/transition detection (based on value changes or signal changes)
+- Rising/falling edge statistics within selected time ranges
 
-### 4. 源码调试
-- RTL 源码高亮与信号关联
-- 双击信号跳转到驱动源
-- 拖拽信号跳转至负载
-- 悬停查看信号当前时刻值
-- 全局搜索与历史记录
+### 4. Source Code Debugging
+- RTL source code highlighting and signal association
+- Double-click signal to jump to driver source
+- Drag signal to jump to load
+- Hover to view current signal value
+- Global search and history
 
-### 5. 全局设置
-- 三种主题模式切换
-- 全局字体配置
-- 快捷键自定义
-- 布局快速恢复
+### 5. Global Settings
+- Three theme mode switching
+- Global font configuration
+- Customizable shortcuts
+- Quick layout restoration
 
 ---
 
-## 快速开始
+## Quick Start
 
-### 下载安装
+### Download and Install
 
-| 平台 | 下载地址 |
+| Platform | Download Link |
 |------|---------|
 | Windows | [BoYa.zip](https://github.com/OS-CHIP/BoYa/releases/download/V1.0.2/BoYa.zip) |
 | Linux | [BoYa-x86_64.AppImage](https://github.com/OS-CHIP/BoYa/releases/download/V1.0.2/BoYa-x86_64.AppImage) |
 
-### 命令bash
+### Command Line Usage
 ```
 BoYa [options] [source-files...]
 
 Options:
-  -h, --help           # 打印帮助信息
-  -f, --filelist <path> # 文件列表输入文件路径（可多次指定）
-  -w, --waveform <path> # 波形输入文件路径
-  --source-files <files> # 目录源文件（.v, .sv 扩展名）
+  -h, --help           # Print help information
+  -f, --filelist <path> # File list input file path (can be specified multiple times)
+  -w, --waveform <path> # Waveform input file path
+  --source-files <files> # Directory source files (.v, .sv extensions)
 ```
 
 ---
 
-## 从源码编译
+## Build from Source
 
-### 环境要求
-| 依赖 | 版本要求 |
+### Environment Requirements
+| Dependency | Version Requirements |
 |------|---------|
-| Qt | 6.x 或更高（6.5+ 推荐） |
-| CMake | 3.16 或更高 |
-| C++ 编译器 | 支持 C++17（如 Windows MSVC 2019/2022, Linux GCC） |
+| Qt | 6.x or higher (6.5+ recommended) |
+| CMake | 3.16 or higher |
+| C++ Compiler | Supports C++17 (e.g., Windows MSVC 2019/2022, Linux GCC) |
 
-### 编译bash
+### Build Instructions
 ```
 git clone https://github.com/OS-CHIP/BoYa.git
 cd BoYa
 
-**使用 Qt Creator（推荐）**
-1. 打开 Qt Creator
-2. 选择 `File` → `Open File or Project` → 打开 `CMakeLists.txt`
-3. 使用默认配置，点击 `Build`
-4. 点击 `Run` 启动 BoYa
+**Using Qt Creator (Recommended)**
+1. Open Qt Creator
+2. Select `File` → `Open File or Project` → open `CMakeLists.txt`
+3. Use default configuration, click `Build`
+4. Click `Run` to start BoYa
 ```
 
 ---
 
-## 反馈与贡献
+## Feedback and Contributions
 
-欢迎各种形式的反馈和贡献！
+Welcome all forms of feedback and contributions!
 
 - **Issues**: [Github Issues](https://github.com/OS-CHIP/BoYa/issues)
-- **Pull Requests**: 随时提交 PR
-- **反馈&合作邮箱**：OSCHIP@126.com
+- **Pull Requests**: Submit PRs at any time
+- **Feedback & Collaboration Email**：OSCHIP@126.com
 
 ---
